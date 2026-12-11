@@ -16,7 +16,5 @@ I am currently working on a game centered around grappling hook mechanics, and I
 
 `Status: Occupied until March 8th — Future plans resume right after.`
 
----
-
 ## Contact
 You can contact me in the email id linked in my profile, I check regularly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
