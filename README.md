@@ -10,7 +10,7 @@ I use languages like C# and GDscript for my game development. I previously also 
 I am currently working on a game centered around grappling hook mechanics, and I am also working towards increasing my C++, C#, and Blender skills along the way.
 
 ### Future plans  
-I plan to participate in more game jams, and learn more about C++ and graphics APIs like **OpneGL**, **Vulcan**, and **DirectX**.
+I plan to participate in more game jams, and learn more about C++ and graphics APIs like **OpenGL**, **Vulkan**, and **DirectX**.
 
 ## Contact
-You can contact me in the email id linked in my profile, I check regualarly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
+You can contact me in the email id linked in my profile, I check regularly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
