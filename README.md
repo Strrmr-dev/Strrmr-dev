@@ -3,8 +3,8 @@
 I am Akshath Jha, a student from India and I do game development and I am currently leaning towards technical systems design.
 
 ## Skill set
-* **Languages:** C#, GDScript, HTML, CSS, JS
-* **Tools & Engines:** Unity, Blender, Godot
+* **Languages:** C#, GDScript, HTML, CSS, JS, Python
+* **Tools & Engines:** Unity, Blender, Godot, VScode
 
 ### Currently working on  
 I am currently working on a game centered around grappling hook mechanics, and I am also working towards increasing my C++, C#, and Blender skills along the way.
