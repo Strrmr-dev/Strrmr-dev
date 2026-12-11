@@ -11,3 +11,6 @@ I am currently working on a game centered around grappling hook mechanics, and I
 
 ### Future plans  
 I plan to participate in more game jams, and learn more about rendering software like OpneGL, Vulcan, and DirectX.
+
+## Contact
+You can contact me in the email id linked in my profile, I check regualrly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
