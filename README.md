@@ -15,4 +15,3 @@ I plan to participate in more game jams, and learn more about C++ and graphics A
 ## Contact
 You can contact me in the email id linked in my profile, I check regualarly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
 
-[![Strrmr-dev's GitHub stats](https://vercel.app)](https://github.com/Strrmr-dev)
