@@ -18,7 +18,7 @@ I am currently working on a game centered around grappling hook mechanics, and I
 * Compete in upcoming **game jams** (post-March 8th)
 * Dive into **C++**, **SDL** and graphics APIs (**OpenGL, Vulkan, DirectX**)
 
-`Status: Occupied until March 8th — Future plans resume right after.`
+`Status: Occupied until March 8th — Future and Current plans resume right after.`
 
 ## Contact
 
