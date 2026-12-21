@@ -1,6 +1,6 @@
 # About me
 
-I am Akshath Jha, a student from India and I do game development and I am currently leaning towards technical systems design.
+I'm Akshath Jha, a student from India focused on game development and leaning towards technical systems design.
 
 ## Skill set
 
@@ -22,6 +22,6 @@ I am currently working on a game centered around grappling hook mechanics, and I
 
 ## Contact
 
-You can contact me in the email id linked in my profile, I check regularly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
+You can contact me via the email id listed on my profile, I check regularly. Contact if you want to work on a project or something. But I am currently occupied until March 8th.
 
 <img width="740" height="247" alt="image" src="https://github.com/user-attachments/assets/5ff96245-8e3b-4006-ac80-7a74b6eb4175" />
