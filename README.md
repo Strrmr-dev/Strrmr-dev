@@ -1,4 +1,4 @@
-## Introduction
+# About me
 
 I am Akshath Jha, a student from India and I do game development and I am currently leaning towards technical systems design.
 
